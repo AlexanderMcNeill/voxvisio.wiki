@@ -6,7 +6,7 @@ _Note: This statement is using back casting and may be changed to match what we 
 
 Vox Visio was written as part of Daniel Mazur and Alex McNeill's undergraduate project. The project 
 
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/tRTbcZMUwAc" frameborder="0" allowfullscreen></iframe>`
+[![Example Video](http://img.youtube.com/vi/tRTbcZMUwAc/0.jpg)](http://www.youtube.com/watch?v=tRTbcZMUwAc)
 
 # Installing
 
