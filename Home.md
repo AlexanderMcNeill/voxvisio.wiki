@@ -5,6 +5,9 @@ Vox Visio is an assistive technology research project that has developed and pro
 _Note: This statement is using back casting and may be changed to match what we have actually achieved_
 
 Vox Visio was written as part of Daniel Mazur and Alex McNeill's undergraduate project. The project 
+
+`<iframe width="560" height="315" src="https://www.youtube.com/embed/tRTbcZMUwAc" frameborder="0" allowfullscreen></iframe>`
+
 # Installing
 
 # For Developers
