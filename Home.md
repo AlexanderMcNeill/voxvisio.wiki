@@ -1,4 +1,4 @@
-<div><img src="http://i.imgur.com/TnyPhlN.png" style="display: block; margin-left: auto; margin-right: auto;" /></div>
+<div><img src="http://i.imgur.com/TnyPhlN.png" style="display: block; margin-left: auto; margin-right: auto;" style="display: block;margin-left: auto;margin-right: auto"/></div>
 
 Vox Visio is an assistive technology research project that has developed and proven an integrated eye gaze and voice control system. The system has been used for formal experiments into computer control and the application will form the basis for an open source repository for assistive technology.
 
