@@ -6,7 +6,7 @@ _Note: This statement is using back casting and may be changed to match what we 
 
 Vox Visio was written as part of Daniel Mazur and Alex McNeill's undergraduate project. The project allows a user to fully control a computer through the use of their voice and eyes. The idea behind the project was to create an affordable software that can be used for research and by people who need it. The project is completely open source and free.
 
-[![Example Video](http://img.youtube.com/vi/tRTbcZMUwAc/0.jpg =100%)](http://www.youtube.com/watch?v=tRTbcZMUwAc)
+[![Example Video](http://img.youtube.com/vi/tRTbcZMUwAc/0.jpg =500px)](http://www.youtube.com/watch?v=tRTbcZMUwAc)
 
 # Installing
 
