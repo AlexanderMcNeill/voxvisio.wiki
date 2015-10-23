@@ -43,3 +43,5 @@ The SettingsSingleton holds all of the shared data settings for use throughout t
 This class is responsable for the loading, saving, and holding of all of the available commands that the system uses. It keeps a list (using the command interface) of all commands that are currently loaded into the system.
 
 The class loads all of the of the commands from a json file ,which a default version is stored in the programs resources, and a working version is created in the same directory as the program's .exe after the first time the program is run.
+
+It also contains an onChange event that triggers when the list of commands are changed, so that any relevant elements (like the settings gui's list of commands) can be changed if required.
