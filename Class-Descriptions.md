@@ -15,3 +15,33 @@ The DictationState takes the voice and eye input and types any spoken words out 
 ### CommandState
 
 The CommandState listens for spoken words, and when it hears one it refrences the word against a list of commands. If any of those commands have that word as their command word, the CommandState will call that command's RunCommand method.
+
+
+
+
+***
+
+<img align="right" src="http://i.imgur.com/3txo3fH.png">
+
+
+### EventSingleton
+
+The EventSingleton class contains two timers that can be registered to for different uses.
+
+The first timer is the update timer, which should be used for any methods that you need to run repeatidly to update or check the state of something.
+
+The second timer is the draw timer, which is used for drawing objects to the form. If you don't want to specifically write all of your own draw methods, I'd recommend that you implement the Overlay interface and register your item's draw to the OverlayForm's list of overlays which will draw it to the screen and make sure the graphics remain on top.
+
+It also provides the events for the Eyex eye fixation data events and the windows voice events.
+
+### SharedObjectSimulator
+<img align="right" src="http://i.imgur.com/OAmtmN4.png">
+
+The SharedObjectSimulator holds the keyboard simulator instance, so that the same simulator is used for all interaction processes to avoid any possible issues that could arise from multiple of them working at the same time.
+
+### SettingsSingleton
+<img align="right" src="http://i.imgur.com/C9Tx1PA.png">
+The SettingsSingleton holds all of the shared data settings for use throughout the program.
+This class is responsable for the loading, saving, and holding of all of the available commands that the system uses. It keeps a list (using the command interface) of all commands that are currently loaded into the system.
+
+The class loads all of the of the commands from a json file ,which a default version is stored in the programs resources, and a working version is created in the same directory as the program's .exe after the first time the program is run.
