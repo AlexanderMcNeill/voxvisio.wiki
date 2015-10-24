@@ -67,6 +67,11 @@ The Command Interface provides a standard access method to all of the different 
 The voice command is the base command. 
 When the user speaks the command word associated with the word, the command will run the keycombo associated with it which will press all of the keys that it holds, this can be things like a mouse click or a keyboard shortcut.
 
+
+
+
+
+
 ### Key Press Command <img align="right" src="https://i.imgur.com/AYaUW96.png">
 
 The key press command is a more specilized command.
