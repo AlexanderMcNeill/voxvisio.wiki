@@ -62,3 +62,10 @@ The fixation class implements the iFixation interface, it stores the fixation's 
 
 ### Command Interface
 The Command Interface provides a standard access method to all of the different command types. Each command type requires a name which differentiates it from all of the others which is provided by the  eCommandType enum. It requires the class to provide a method to save and load from json. It also provides a run method that all commands that will be run when the command's command word is spoken.
+
+### Voice Command
+### Key Press Command <img align="right" src="https://i.imgur.com/AYaUW96.png">
+
+### Open Program Command
+
+
