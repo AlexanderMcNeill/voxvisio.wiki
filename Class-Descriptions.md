@@ -37,6 +37,9 @@ It also provides the events for the Eyex eye fixation data events and the window
 ### SharedObjectSimulator <img align="right" src="http://i.imgur.com/OAmtmN4.png">
 
 The SharedObjectSimulator holds the keyboard simulator instance, so that the same simulator is used for all interaction processes to avoid any possible issues that could arise from multiple of them working at the same time.
+<br/>
+<br/>
+<br/>``
 ***
 ### SettingsSingleton <img align="right" src="http://i.imgur.com/C9Tx1PA.png">
 The SettingsSingleton holds all of the shared data settings for use throughout the program.
@@ -66,11 +69,16 @@ The Command Interface provides a standard access method to all of the different 
 ### Voice Command
 The voice command is the base command. 
 When the user speaks the command word associated with the word, the command will run the keycombo associated with it which will press all of the keys that it holds, this can be things like a mouse click or a keyboard shortcut.
-
-	
-	
-	
-	
+   
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 
 ### Key Press Command <img align="right" src="https://i.imgur.com/AYaUW96.png">
 
@@ -79,3 +87,5 @@ It is aimed mainly towards people who may not be able to use a keyboard and mous
 
 ### Open Program Command
 
+The open program command holds an address to an exe on the computer.    
+When the command is triggered via a voice keyword the command will lunch the .exe file that it is pointed at.
