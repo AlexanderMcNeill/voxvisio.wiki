@@ -47,7 +47,8 @@ The class loads all of the of the commands from a json file ,which a default ver
 It also contains an onChange event that triggers when the list of commands are changed, so that any relevant elements (like the settings gui's list of commands) can be changed if required.
 
 ***
-### iFixation Interface <img src="https://i.imgur.com/9PPDXnl.png">
+<img src="https://i.imgur.com/9PPDXnl.png">
+### iFixation Interface 
 The fixation interface provides 3 methods:
 * GetFixationLocation - This should provide the location on the screen where the user has clicked.
 * GetFixationPhase    - This provides the phase of the fixation (  fixation in progress, or finished )
@@ -55,3 +56,9 @@ The fixation interface provides 3 methods:
 
 ### Fixation class
 The fixation class implements the iFixation interface, it stores the fixation's location and the phase of the fixation, and provides methods for getting and manipulating data that needs to be changed.
+
+***
+<img align="right" https://i.imgur.com/Tqt2kvI.png>
+
+### Command Interface
+The Command Interface provides a standard access method to all of the different command types. Each command type requires a name which differentiates it from all of the others which is provided by the  eCommandType enum. It requires the class to provide a method to save and load from json. It also provides a run method that all commands that will be run when the command's command word is spoken.
