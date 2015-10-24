@@ -45,3 +45,13 @@ This class is responsable for the loading, saving, and holding of all of the ava
 The class loads all of the of the commands from a json file ,which a default version is stored in the programs resources, and a working version is created in the same directory as the program's .exe after the first time the program is run.
 
 It also contains an onChange event that triggers when the list of commands are changed, so that any relevant elements (like the settings gui's list of commands) can be changed if required.
+
+***
+### iFixation Interface <img align="right" src="https://i.imgur.com/9PPDXnl.png">
+The fixation interface provides 3 methods:
+* GetFixationLocation - This should provide the location on the screen where the user has clicked.
+* GetFixationPhase    - This provides the phase of the fixation (  fixation in progress, or finished )
+* SetFixationFinished - Used to change a fixation in progress to a finished one.
+
+### Fixation class
+The fixation class implements the iFixation interface, it stores the fixation's location and the phase of the fixation, and provides methods for getting and manipulating data that needs to be changed.
