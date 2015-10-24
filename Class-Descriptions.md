@@ -58,7 +58,7 @@ The fixation interface provides 3 methods:
 The fixation class implements the iFixation interface, it stores the fixation's location and the phase of the fixation, and provides methods for getting and manipulating data that needs to be changed.
 
 ***
-<img align="right" src="https://i.imgur.com/Tqt2kvI.png">
+<img align="right" src="https://i.imgur.com/228AobD.png">
 
 ### Command Interface
 The Command Interface provides a standard access method to all of the different command types. Each command type requires a name which differentiates it from all of the others which is provided by the  eCommandType enum. It requires the class to provide a method to save and load from json. It also provides a run method that all commands that will be run when the command's command word is spoken.
