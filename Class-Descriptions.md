@@ -47,7 +47,7 @@ The class loads all of the of the commands from a json file ,which a default ver
 It also contains an onChange event that triggers when the list of commands are changed, so that any relevant elements (like the settings gui's list of commands) can be changed if required.
 
 ***
-### iFixation Interface <img align="right" src="https://i.imgur.com/9PPDXnl.png">
+### iFixation Interface <img src="https://i.imgur.com/9PPDXnl.png">
 The fixation interface provides 3 methods:
 * GetFixationLocation - This should provide the location on the screen where the user has clicked.
 * GetFixationPhase    - This provides the phase of the fixation (  fixation in progress, or finished )
