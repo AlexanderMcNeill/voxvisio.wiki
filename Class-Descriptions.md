@@ -64,8 +64,13 @@ The fixation class implements the iFixation interface, it stores the fixation's 
 The Command Interface provides a standard access method to all of the different command types. Each command type requires a name which differentiates it from all of the others which is provided by the  eCommandType enum. It requires the class to provide a method to save and load from json. It also provides a run method that all commands that will be run when the command's command word is spoken.
 
 ### Voice Command
+The voice command is the base command. 
+When the user speaks the command word associated with the word, the command will run the keycombo associated with it which will press all of the keys that it holds, this can be things like a mouse click or a keyboard shortcut.
+
 ### Key Press Command <img align="right" src="https://i.imgur.com/AYaUW96.png">
 
-### Open Program Command
+The key press command is a more specilized command.
+It is aimed mainly towards people who may not be able to use a keyboard and mouse, so would benefit from the use of the system, but are able to press a single key that they have access to. This allows them to tie this key to a command, like for example clicking the mouse.
 
+### Open Program Command
 
