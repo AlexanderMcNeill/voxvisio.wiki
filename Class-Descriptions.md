@@ -84,8 +84,23 @@ When the user speaks the command word associated with the word, the command will
 
 The key press command is a more specilized command.
 It is aimed mainly towards people who may not be able to use a keyboard and mouse, so would benefit from the use of the system, but are able to press a single key that they have access to. This allows them to tie this key to a command, like for example clicking the mouse.
-
+<br/>
+<br/>
 ### Open Program Command
 
 The open program command holds an address to an exe on the computer.    
-When the command is triggered via a voice keyword the command will lunch the .exe file that it is pointed at.
+When the command is triggered via a voice keyword the command will launch the .exe file that it is pointed at.
+<br/>
+<br/>
+### eCommandType
+The eCommandType enum is used to indicate the phase that the fixation is currently in.
+<br/>
+<br/>
+<br/>
+<br/>
+
+### KeyCombo <img align="right" src="https://i.imgur.com/R7EaPdy.png">
+The KeyCombo class is the way that the commands store their key combination.
+It holds a list of VirtualKeyCode objects, and an inputsimulator that is used to run the actual keypresses.
+It will press down every key held inside of it's list and then release them all, which means that any keys in the list will be pressed in combination, with the exception of mouse clicks, which will happen as the other keys are pressed down.
+
