@@ -98,9 +98,14 @@ The eCommandType enum is used to indicate the phase that the fixation is current
 <br/>
 <br/>
 <br/>
-
+<br/>
+<br/>
+<br/>
 ### KeyCombo <img align="right" src="https://i.imgur.com/R7EaPdy.png">
 The KeyCombo class is the way that the commands store their key combination.
 It holds a list of VirtualKeyCode objects, and an inputsimulator that is used to run the actual keypresses.
 It will press down every key held inside of it's list and then release them all, which means that any keys in the list will be pressed in combination, with the exception of mouse clicks, which will happen as the other keys are pressed down.
 
+***
+### EventList<T> <img align="right" src=" https://i.imgur.com/rRneIEl.png">
+The event list is a child of the List class that provides an onchange method that is fired whenever it's Add, Remove, or RemoveAt methods are used.
