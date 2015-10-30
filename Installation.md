@@ -11,7 +11,7 @@ There are supplied checksum values for each installer so that it can be checked 
 **Step 1**:    
    Purchase a [Tobii Eyex](http://www.tobii.com/xperience/products/buy/) Eye tracker and install it on your screen.   
 **Step 2**:   
-   [Download](http://developer.tobii.com/eyex-sdk/) and install the Tobii Drivers for .Net.    
+   [Download](http://developer.tobii.com/eyex-sdk/) and install the Tobii Drivers/SDK for .Net.    
  
 **Step 3 Option Zip**:   
    Extract the files into a folder of your choosing.   
