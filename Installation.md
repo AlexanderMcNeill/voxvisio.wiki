@@ -8,11 +8,11 @@ The other option is to use the .zip file and extract all of the files to a folde
 From there all you need to do is run the VoxVisio.exe to start the program.
 
 There are supplied checksum values for each installer so that it can be checked if the file was downloaded correctly.
-Step 1: 
+Step 1:    
    Purchase a [Tobii Eyex](http://www.tobii.com/xperience/products/buy/) Eye tracker and install it on your screen.
-Step 2:
+Step 2:   
    [Download](http://developer.tobii.com/eyex-sdk/) and install the Tobii Drivers for .Net.
-_Step 3:_
+_Step 3:_   
    _Download your chosen instillation method._
 Step 3 Option Zip:
    Extract the files into a folder of your choosing.
