@@ -4,4 +4,4 @@ Vox Visio is an assistive technology research project that has developed and pro
 
 Vox Visio was written as part of Daniel Mazur and Alex McNeill's undergraduate project. The project allows a user to fully control a computer through the use of their voice and eyes. The idea behind the project was to create an affordable software that can be used for research and by people who need it. The project is completely open source and free.
 
-<a href="https://www.youtube.com/watch?v=Ql6m0KnVtdM"><img src="http://img.youtube.com/vi/Ql6m0KnVtdM/0.jpg" width="100%" alt= "Install Instructions Video"/></a>
+<a href="http://www.youtube.com/watch?v=tRTbcZMUwAc"><img src="http://img.youtube.com/vi/tRTbcZMUwAc/0.jpg" width="100%" alt= "Example Video"/></a>
