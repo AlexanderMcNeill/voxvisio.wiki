@@ -3,7 +3,7 @@
 To Include:   
 - [ ] Development and Build Environments
 - [ ] Developing with Tobii EyeX
-- [ ] InputSimulator
+- [x] InputSimulator
 - [ ] Windows Speech Recognition
-- [ ] Dealing with JSON
+- [x] Dealing with JSON
 - [ ] Internal Resources
