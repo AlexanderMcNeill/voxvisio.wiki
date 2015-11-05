@@ -24,4 +24,5 @@ Make sure you have a microphone installed / plugged in to the computer.
 **Step 5**: find the filder you have either installed the program to, or extracted the files to and run the VoxVisio.exe file.
 Congratulations, you now have it running!
 
+# Instructional Video
 <a href="https://www.youtube.com/watch?v=Ql6m0KnVtdM"><img src="http://img.youtube.com/vi/Ql6m0KnVtdM/0.jpg" width="100%" alt= "Install Instructions Video"/></a>
