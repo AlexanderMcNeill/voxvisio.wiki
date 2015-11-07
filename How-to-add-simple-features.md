@@ -13,4 +13,3 @@ Now add all the needed logic and objects for you state. Things you should note w
 
 # Adding a new Command
 
-# Adding a new Complex Command
