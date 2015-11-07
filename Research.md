@@ -1,1 +1,3 @@
-Research data and analysis
+VoxVisio has been used for a small introductory study to test the interaction which can be found [here](https://drive.google.com/file/d/0B50js567UZjpT2xKaHhoNWYwd0E/view?usp=sharing).
+
+The study shows that the system is faster than a gaze-only interaction system called Tobii Windows Control and competitive with a voice only interaction system called Dragon Naturally speaking. A rigorous study is planned to provide quantitative evidence that the interaction paradigm is faster than other accessibility options.
